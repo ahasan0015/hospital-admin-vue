@@ -1,38 +1,114 @@
-# hospital-admin-vue
+🚀 Features
+👨‍⚕️ Admin & Staff Management
 
-This template should help get you started developing with Vue 3 in Vite.
+Admin dashboard with analytics
 
-## Recommended IDE Setup
+Role-based user access (Admin, Doctor, Nurse, Receptionist, Pharmacist)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Department & designation management
 
-## Recommended Browser Setup
+🩺 Patient Management
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Patient registration & profile
 
-## Customize configuration
+OPD / IPD management
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Appointment booking
 
-## Project Setup
+Admission & discharge summary
 
-```sh
+💊 Pharmacy & Inventory
+
+Medicine list & categories
+
+Stock in/out management
+
+Medicine expiry tracking
+
+🧾 Billing & Accounts
+
+Patient billing
+
+Invoice generation
+
+Payment history
+
+📅 Appointments
+
+Doctor schedule
+
+Appointment confirmation
+
+Visit history
+
+🛏️ Bed & Ward Management
+
+Bed availability
+
+Ward assignment
+
+Real-time status updates
+
+📄 Reports
+
+Patient reports
+
+Billing reports
+
+Daily/Monthly analytics
+
+🛠️ Tech Stack
+
+Vue 3 (Composition API)
+
+Vite
+
+Pinia
+
+Vue Router
+
+Axios (API calls)
+
+Bootstrap 
+
+📦 API Backend
+
+This frontend is designed to work with:
+
+Laravel API
+or
+
+Any RESTful backend
+
+📁 Project Setup
+
+Install dependencies:
+
 npm install
-```
 
-### Compile and Hot-Reload for Development
 
-```sh
+Start development:
+
 npm run dev
-```
 
-### Compile and Minify for Production
 
-```sh
+Build for production:
+
 npm run build
-```
+
+🎯 Purpose
+
+This project is focused on:
+
+Learning Vue by building a real-world HMS
+
+Practising REST API integration
+
+Preparing portfolio-ready software
+
+Expanding knowledge of enterprise management systems
+
+📌 Status
+
+🚧 Under Development
+Will continuously update with new modules & enhancements.
